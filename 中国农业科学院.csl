@@ -360,7 +360,7 @@
       <key macro="author-intext-en"/>
       <key macro="issued-year"/>
     </sort>
-    <layout prefix="（" suffix="）" delimiter="; " locale="en">
+    <layout prefix="（" suffix="）" delimiter="; " locale="en eng">
       <group delimiter=", ">
         <text macro="author-intext-en"/>
         <text macro="issued-year"/>
@@ -378,7 +378,7 @@
       <key macro="author"/>
       <key macro="issued-year"/>
     </sort>
-    <layout locale="en">
+    <layout locale="en eng">
       <text macro="entry-layout" suffix="."/>
     </layout>
     <layout>
